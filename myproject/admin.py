@@ -1,4 +1,3 @@
 from django.contrib import admin
-from .models import Book, Contact
-admin.site.register(Book)
+from .models import  Contact
 admin.site.register(Contact)
